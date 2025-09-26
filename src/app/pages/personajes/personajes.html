@@ -1,0 +1,15 @@
+<div class="row">
+  @for (personaje of futurama; track personaje) {
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img [src]="personaje.images.main" class="card-img-top" alt="{{personaje.name.last}}" style="height:200px; width: 100%; object-fit: contain;" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">{{personaje.name.last}}</h5>
+         <button class="btn btn-secondary" routerLink="/detallesdepersonajes/{{personaje.id}}">Mas información</button>
+          <div class="mt-auto">
+          </div>
+        </div>
+      </div>
+    </div>
+  }
+</div>

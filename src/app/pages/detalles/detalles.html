@@ -1,0 +1,9 @@
+@for(pelicula of peliculas; track peliculas){
+    @if(pelicula.titulo === id){
+        titulo: {{pelicula.titulo}}
+        <br>
+        año: {{pelicula.anio}}
+        <br>
+        descripción: {{pelicula.descripcion}}
+    }
+}

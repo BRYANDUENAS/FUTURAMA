@@ -1,0 +1,19 @@
+<div class="row">
+
+    @for( pelicula of peliculas; track pelicula){
+
+        <div class="col-md-4">
+            <div class="thumbnail">
+                <img src="{{pelicula.image}}" width="100px"/>      
+                <p>
+                    {{pelicula.descripcion}}
+                </p>
+
+                <button class="btn btn-secondary" routerLink="/detalles/{{pelicula.titulo}}">Mas información</button>
+
+            </div>
+        </div>
+    }
+
+
+</div>
